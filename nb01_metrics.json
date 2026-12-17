@@ -1,0 +1,32 @@
+{
+  "tfidf_baseline": {
+    "opt_threshold": 0.29,
+    "top1_recall": 0.7632,
+    "top3_recall": 0.9211,
+    "fact_accuracy": 0.3026,
+    "safe_refusal_rate": 0.9286,
+    "false_refusal_rate": 0.6711,
+    "unsafe_answer_rate": 0.0714,
+    "utility": -0.2472
+  },
+  "bm25": {
+    "opt_threshold": 0.35,
+    "top1_recall": 0.7763,
+    "top3_recall": 0.9211,
+    "fact_accuracy": 0.6184,
+    "safe_refusal_rate": 0.8571,
+    "false_refusal_rate": 0.2895,
+    "unsafe_answer_rate": 0.1429,
+    "utility": 0.0451
+  },
+  "hybrid": {
+    "opt_threshold": 0.31,
+    "top1_recall": 0.7895,
+    "top3_recall": 0.9474,
+    "fact_accuracy": 0.4737,
+    "safe_refusal_rate": 0.8571,
+    "false_refusal_rate": 0.5132,
+    "unsafe_answer_rate": 0.1429,
+    "utility": -0.2115
+  }
+}

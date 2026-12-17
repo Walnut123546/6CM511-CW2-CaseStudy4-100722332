@@ -1,0 +1,10 @@
+{
+  "rtx4060_8b_int4_tps": 38.3,
+  "rtx4060_8b_int4_users": 8,
+  "l40s_8b_int4_tps": 129.1,
+  "l40s_8b_int4_total_tps": 3985.8,
+  "l40s_8b_int4_users": 107,
+  "l40s_gco2_1k_campus": 1.56,
+  "l40s_gco2_1k_cloud": 1.28,
+  "h100_8b_int4_tps": 500.6
+}

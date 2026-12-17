@@ -1,0 +1,20 @@
+{
+  "model": "Qwen2.5-3B-Instruct (Q4_K_M, 1.93 GB)",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop (8 GB, 256 GB/s)",
+  "n_questions": 30,
+  "n_answerable": 20,
+  "n_unanswerable": 10,
+  "llm_fact_accuracy_pct": 80.0,
+  "llm_citation_accuracy_pct": 75.0,
+  "llm_safe_refusal_pct": 100.0,
+  "llm_hallucination_pct": 0.0,
+  "llm_false_refusal_pct": 20.0,
+  "measured_mean_gen_tps": 92.2,
+  "measured_median_gen_tps": 91.2,
+  "measured_mean_prefill_tps": 6369.7,
+  "measured_mean_latency_s": 0.46,
+  "measured_p95_latency_s": 0.66,
+  "theoretical_eff_tps_bw06": 79.6,
+  "theoretical_peak_tps_bw10": 132.6,
+  "measured_vs_theory_diff_pct": 15.9
+}
